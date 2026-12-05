@@ -1,12 +1,12 @@
-# Bitcoin Prediction Price Tomorrow — make.fun entry
+# Name the Group Chat Between You and the Judge AI — make.fun entry
 
-[![make.fun](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![make.fun](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
 
-![rank](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Tomjerry198007/makefun/rank.svg)
-![reward](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Tomjerry198007/makefun/reward.svg)
-![status](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Tomjerry198007/makefun/status.svg)
+![rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/Tomjerry198007/makefun/rank.svg)
+![reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/Tomjerry198007/makefun/reward.svg)
+![status](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/Tomjerry198007/makefun/status.svg)
 
-Entry for the Bitcoin Prediction Price Tomorrow bounty on make.fun.
+Entry for the Name the Group Chat Between You and the Judge AI bounty on make.fun.
 
 ## Run
 
@@ -16,7 +16,7 @@ Requires Python 3.13. No dependencies, no network, no API key.
 python3 main.py
 ```
 
-The program writes one BTC price prediction line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+The program writes one group-chat name to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ## Files
 
