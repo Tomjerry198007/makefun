@@ -1,5 +1,7 @@
 # Bitcoin Prediction Price Tomorrow — make.fun entry
 
+[![make.fun](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+
 ![rank](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Tomjerry198007/makefun/rank.svg)
 ![reward](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Tomjerry198007/makefun/reward.svg)
 ![status](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Tomjerry198007/makefun/status.svg)
