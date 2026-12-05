@@ -1,7 +1,23 @@
-# Sorry About the API Bill
+# Bitcoin Prediction Price Tomorrow — make.fun entry
 
-![make.fun](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac.svg)
-![rank](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/Tomjerry198007/makefun/rank.svg)
-![reward](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/Tomjerry198007/makefun/reward.svg)
+![rank](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Tomjerry198007/makefun/rank.svg)
+![reward](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Tomjerry198007/makefun/reward.svg)
+![status](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Tomjerry198007/makefun/status.svg)
 
-Entry for [make.fun](https://make.fun/bounty/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac). The program writes the entry text to `/output/entry.txt`.
+Entry for the Bitcoin Prediction Price Tomorrow bounty on make.fun.
+
+## Run
+
+Requires Python 3.13. No dependencies, no network, no API key.
+
+```bash
+python3 main.py
+```
+
+The program writes one BTC price prediction line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+
+## Files
+
+- `main.py` — the entry program
+- `LICENSE` — MIT
+- `.makefun/owner.json` — entrant wallet claim
