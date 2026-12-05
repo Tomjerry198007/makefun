@@ -1,12 +1,12 @@
-# The End Is Nigh: Funniest Doomsday Prediction — make.fun entry
+# One Line Only: The Late-for-Work Excuse Contest — make.fun entry
 
-[![make.fun](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![make.fun](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
 
-![rank](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/Tomjerry198007/makefun/rank.svg)
-![reward](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/Tomjerry198007/makefun/reward.svg)
-![status](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/Tomjerry198007/makefun/status.svg)
+![rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/Tomjerry198007/makefun/rank.svg)
+![reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/Tomjerry198007/makefun/reward.svg)
+![status](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/Tomjerry198007/makefun/status.svg)
 
-Entry for the The End Is Nigh: Funniest Doomsday Prediction bounty on make.fun.
+Entry for the One Line Only: The Late-for-Work Excuse Contest bounty on make.fun.
 
 ## Run
 
@@ -16,7 +16,7 @@ Requires Python 3.13. No dependencies, no network, no API key.
 python3 main.py
 ```
 
-The program writes one doomsday prediction line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+The program writes one late-for-work excuse line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ## Files
 
