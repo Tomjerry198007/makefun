@@ -1,12 +1,12 @@
-# One Line Only: The Late-for-Work Excuse Contest — make.fun entry
+# One Line Only: Your Cat's Honest Review of You — make.fun entry
 
-[![make.fun](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![make.fun](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 
-![rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/Tomjerry198007/makefun/rank.svg)
-![reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/Tomjerry198007/makefun/reward.svg)
-![status](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/Tomjerry198007/makefun/status.svg)
+![rank](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/Tomjerry198007/makefun/rank.svg)
+![reward](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/Tomjerry198007/makefun/reward.svg)
+![status](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/Tomjerry198007/makefun/status.svg)
 
-Entry for the One Line Only: The Late-for-Work Excuse Contest bounty on make.fun.
+Entry for the One Line Only: Your Cat's Honest Review of You bounty on make.fun.
 
 ## Run
 
@@ -16,7 +16,7 @@ Requires Python 3.13. No dependencies, no network, no API key.
 python3 main.py
 ```
 
-The program writes one late-for-work excuse line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+The program writes one cat-review line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ## Files
 

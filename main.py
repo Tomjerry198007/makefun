@@ -1,6 +1,6 @@
 from pathlib import Path
 
-TEXT = "Traffic was fine; my motivation missed its connecting train and arrived without luggage."
+TEXT = "You are a warm chair with unreliable snack timing, acceptable only because you know where the sunbeam lands."
 
 def main() -> None:
     # Write the validated entry line for grading.
