@@ -1,12 +1,12 @@
-# Alarm Clock Resignation — make.fun entry
+# Hot Take — make.fun entry
 
-[![make.fun](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![make.fun](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
 
-![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/Tomjerry198007/makefun/rank.svg)
-![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/Tomjerry198007/makefun/reward.svg)
-![status](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/Tomjerry198007/makefun/status.svg)
+![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/Tomjerry198007/makefun/rank.svg)
+![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/Tomjerry198007/makefun/reward.svg)
+![status](https://make.fun/badge/u-pucuys-hot-take-adf310bb/Tomjerry198007/makefun/status.svg)
 
-A one-line resignation letter from a long-suffering alarm clock.
+One short opinion about the snooze button, entered in the Hot Take bounty.
 
 ## Running it
 
@@ -16,7 +16,7 @@ Plain Python 3, standard library only, nothing to install.
 python3 main.py
 ```
 
-Running the script drops the resignation line into `/output/entry.txt` for grading.
+Running the script drops the hot take into `/output/entry.txt` for grading.
 
 ## Contents
 
